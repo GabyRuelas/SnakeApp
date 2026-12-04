@@ -1,56 +1,90 @@
-# Welcome to your Expo app 👋
+# SnakeApp - CW07: Using Gestures
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Description
 
-## Get started
+SnakeApp is a mobile application based on the classic
+Snake game, developed using Expo, React Native and TypeScript.
 
-1. Install dependencies
+The player controls the snake by swiping on the screen.
+The snake grows and earns points every time it eats food.
+The game ends when the snake hits a wall or its own body.
 
-   ```bash
-   npm install
-   ```
+## Features
 
-2. Start the app
+- Automatic snake movement.
+- Gesture-based controls.
+- Random food positions.
+- Snake growth.
+- Score system.
+- Collision detection.
+- Game Over screen.
+- Restart button.
 
-   ```bash
-   npx expo start
-   ```
+## Technologies
 
-In the output, you'll find options to open the app in a
+- Expo
+- React Native
+- TypeScript
+- Expo Router
+- React Native Gesture Handler
+- React Native Safe Area Context
+- Expo Vector Icons
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Project Structure
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- components/
+  - Food.tsx
+  - Game.tsx
+  - Header.tsx
+  - Snake.tsx
+- styles/
+  - colors.ts
+- types/
+  - types.ts
+- utils/
+  - checkEatsFood.ts
+  - checkGameOver.ts
+  - randomFoodPosition.ts
+- src/app/
+  - index.tsx
+  - _layout.tsx
 
-## Get a fresh project
+## Installation
 
-When you're ready, run:
+Install the dependencies:
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Start the application:
 
-### Other setup steps
+```bash
+npx expo start
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+Scan the QR code using Expo Go.
 
-## Learn more
+## How to Play
 
-To learn more about developing your project with Expo, look at the following resources:
+- Swipe up to move up.
+- Swipe down to move down.
+- Swipe left to move left.
+- Swipe right to move right.
+- Eat food to earn 10 points.
+- Avoid walls and the snake's own body.
+- Press the restart button to start a new game.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Learning Outcomes
 
-## Join the community
+Through this activity, I learned how to use gesture
+handlers, components, states and utility functions
+to develop an interactive mobile application.
 
-Join our community of developers creating universal apps.
+I also learned how to organize a React Native project
+and update the user interface based on changes in
+the game state.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Activity
+
+CW07: Using Gestures
